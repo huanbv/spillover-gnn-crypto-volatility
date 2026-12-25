@@ -1,0 +1,22 @@
+id	label	weight<Papers>	score<Avg. pub. year>	score<Study coverage>
+1	cryptocurrency	2068	2023.9	1
+2	realized volatility	535	2022.2	1
+3	volatility forecasting	577	2023.3	1
+4	intraday / high-frequency	414	2023.4	1
+5	HAR model	100	2022.9	1
+6	GARCH	542	2023.4	0
+7	machine learning	981	2024.9	1
+8	deep learning	2862	2024.8	1
+9	graph neural network	3058	2024.8	1
+10	attention mechanism	829	2024.9	1
+11	volatility spillover	1189	2023.1	1
+12	connectedness (Diebold-Yilmaz)	655	2023.8	1
+13	contagion / systemic risk	650	2024.0	1
+14	financial network	389	2024.5	1
+15	cross-asset information	216	2024.5	1
+16	market stress / crisis	789	2023.6	1
+17	regime switching	92	2023.9	0
+18	model confidence set	17	2023.7	1
+19	Diebold-Mariano test	27	2025.1	1
+20	interpretability	775	2025.3	1
+21	This study	613	2026.0	2

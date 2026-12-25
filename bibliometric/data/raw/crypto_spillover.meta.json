@@ -1,0 +1,9 @@
+{
+  "name": "crypto_spillover",
+  "query": "(cryptocurrency OR cryptocurrencies OR bitcoin OR ethereum OR crypto) AND (spillover OR spillovers OR connectedness OR contagion OR \"systemic risk\") AND volatility",
+  "years": "2012-2026",
+  "records": 1336,
+  "openalex_count": 1336,
+  "downloaded_utc": "2026-11-06T03:38:48+00:00",
+  "api": "https://api.openalex.org/works"
+}

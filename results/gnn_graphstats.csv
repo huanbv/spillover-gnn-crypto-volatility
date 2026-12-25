@@ -1,0 +1,2 @@
+mean_w,sd_w_within_day,p5,p95,rel_dev_uniform,corr_spill_corrgraph,sd_corrgraph_within_day,days
+0.11111111,0.021093668,0.07300064,0.1447819,0.14919218,0.9094636400169815,0.01117538,1370

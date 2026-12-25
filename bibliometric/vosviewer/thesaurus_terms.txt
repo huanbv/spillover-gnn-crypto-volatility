@@ -1,0 +1,269 @@
+label	replace by
+realised volatility	realized volatility
+realized volatility rv	realized volatility
+rv	realized volatility
+realized variance	realized volatility
+realised variance	realized volatility
+long short term memory	lstm
+long short-term memory	lstm
+lstm model	lstm
+long short-term memory network	lstm
+lstm network	lstm
+gated recurrent unit	gru
+heterogeneous autoregressive model	har model
+har	har model
+har rv	har model
+har-rv	har model
+har-rv model	har model
+cryptocurrencies	cryptocurrency
+cryptocurrency market	cryptocurrency
+bitcoin price	bitcoin
+btc	bitcoin
+garch model	garch
+garch-type model	garch
+neural networks	neural network
+artificial neural network	neural network
+deep learning model	deep learning
+machine learning model	machine learning
+machine learning method	machine learning
+machine learning technique	machine learning
+attention mechanisms	attention mechanism
+high frequency data	high-frequency data
+model confidence set mcs	model confidence set
+mcs	model confidence set
+concept drift detection	concept drift
+drift	concept drift
+real time	real-time
+time series forecasting	time-series forecasting
+code	
+pipeline	
+record	
+label	
+http	
+figure	
+table	
+part	
+version	
+package	
+script	
+run	
+file	
+site	
+report	
+path	
+margin	
+grid	
+target	
+task	
+claim	
+position	
+action	
+self	
+pre	
+presence	
+perspective	
+person	
+world	
+latter	
+master	
+register	
+learn	
+gate	
+tier	
+authority	
+disruption	
+station	
+update	
+ratio	
+artifact	
+fold	
+split	
+verification	
+controller	
+safety	
+energy	
+characteristic	
+specification	
+index	
+calculation	
+significance	
+possibility	
+guarantee	
+training	
+transfer	
+instrument	
+reference	
+publication	
+query	
+seed	
+core	
+view	
+flag	
+fraction	
+art	
+proof	
+suite	
+i e	
+githubcom	
+cc by	
+license	
+repository	
+manuscript	
+abstract	
+paper	
+paper proposes	
+proposed model	
+study	
+article	
+research	
+result	
+results	
+finding	
+approach	
+method	
+methodology	
+purpose	
+author	
+literature	
+case	
+number	
+use	
+addition	
+order	
+aim	
+work	
+contribution	
+evidence	
+fact	
+respect	
+term	
+terms	
+rest	
+elsevier b.v.	
+elsevier	
+springer	
+copyright	
+rights	
+taylor	
+francis	
+wiley	
+ltd	
+need	
+impact	
+challenge	
+role	
+problem	
+field	
+context	
+example	
+focus	
+benefit	
+hand	
+output	
+practitioner	
+policymaker	
+novelty	
+contrast	
+development	
+relationship	
+behavior	
+strategy	
+trend	
+experiment	
+test	
+results highlight	
+empirical result	
+sample	
+combination	
+march	
+thesis	
+series	
+window	
+day	
+importance	
+insight	
+implication	
+value	
+period	
+level	
+set	
+information	
+analysis	
+comparison	
+investor	
+researcher	
+year	
+time	
+way	
+effect	
+factor	
+process	
+system	
+accuracy	
+performance	
+prediction	
+forecast	
+forecasting	
+data	
+model	
+models	
+market	
+application	
+objective	
+january	
+february	
+april	
+may	
+june	
+july	
+august	
+september	
+october	
+november	
+december	
+state	
+mechanism	
+environment	
+area	
+domain	
+issue	
+limitation	
+potential	
+review	
+goal	
+end	
+novel	
+future	
+advantage	
+deep	
+input	
+text	
+interaction	
+technology	
+industry	
+trade	
+trader	
+future research	
+recent year	
+mean	
+sum	
+variation	
+proxy	
+ability	
+effectiveness	
+influence	
+weight	
+parameter	
+integration	
+finance	
+algorithm	
+architecture	
+regulator	
+particular attention	
+advance	
+investment decision	
+empirical analysis	
+comparative analysis	
+financial market	
+financial data	
+financial institution	

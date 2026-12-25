@@ -1,0 +1,191 @@
+a,b,co_papers,expected_if_independent,association_strength,both_in_study
+contagion / systemic risk,model confidence set,0,2.1,0.0,True
+financial network,model confidence set,0,1.3,0.0,True
+regime switching,model confidence set,0,0.3,0.0,False
+attention mechanism,model confidence set,0,2.7,0.0,True
+realized volatility,attention mechanism,4,84.7,0.05,True
+HAR model,attention mechanism,1,15.8,0.06,True
+GARCH,graph neural network,21,316.4,0.07,False
+realized volatility,graph neural network,21,312.3,0.07,True
+graph neural network,volatility spillover,57,694.0,0.08,True
+graph neural network,connectedness (Diebold-Yilmaz),34,382.3,0.09,True
+graph neural network,regime switching,5,53.7,0.09,False
+deep learning,connectedness (Diebold-Yilmaz),40,357.8,0.11,True
+HAR model,graph neural network,7,58.4,0.12,True
+deep learning,volatility spillover,81,649.5,0.12,True
+attention mechanism,volatility spillover,26,188.1,0.14,True
+GARCH,attention mechanism,15,85.8,0.17,False
+volatility spillover,interpretability,30,175.9,0.17,True
+connectedness (Diebold-Yilmaz),interpretability,16,96.9,0.17,True
+volatility forecasting,graph neural network,57,336.8,0.17,True
+attention mechanism,connectedness (Diebold-Yilmaz),19,103.6,0.18,True
+realized volatility,deep learning,56,292.3,0.19,True
+machine learning,volatility spillover,44,222.6,0.2,True
+graph neural network,model confidence set,2,9.9,0.2,True
+machine learning,connectedness (Diebold-Yilmaz),26,122.6,0.21,True
+realized volatility,interpretability,20,79.1,0.25,True
+graph neural network,Diebold-Mariano test,4,15.8,0.25,True
+GARCH,interpretability,20,80.2,0.25,False
+graph neural network,market stress / crisis,118,460.5,0.26,True
+HAR model,financial network,2,7.4,0.27,True
+attention mechanism,regime switching,4,14.6,0.27,False
+attention mechanism,market stress / crisis,34,124.8,0.27,True
+machine learning,regime switching,5,17.2,0.29,False
+volatility forecasting,attention mechanism,27,91.3,0.3,True
+deep learning,market stress / crisis,129,431.0,0.3,True
+deep learning,regime switching,15,50.3,0.3,False
+machine learning,market stress / crisis,46,147.7,0.31,True
+cryptocurrency,graph neural network,370,1207.1,0.31,True
+GARCH,deep learning,94,296.1,0.32,False
+GARCH,financial network,14,40.2,0.35,False
+HAR model,deep learning,19,54.6,0.35,True
+cryptocurrency,attention mechanism,113,327.2,0.35,True
+graph neural network,contagion / systemic risk,137,379.4,0.36,True
+market stress / crisis,interpretability,43,116.7,0.37,True
+cryptocurrency,interpretability,118,305.9,0.39,True
+model confidence set,interpretability,1,2.5,0.4,True
+HAR model,interpretability,6,14.8,0.41,True
+deep learning,contagion / systemic risk,151,355.1,0.43,True
+cryptocurrency,deep learning,486,1129.7,0.43,True
+realized volatility,machine learning,44,100.2,0.44,True
+intraday / high-frequency,graph neural network,109,241.7,0.45,True
+attention mechanism,contagion / systemic risk,46,102.9,0.45,True
+attention mechanism,Diebold-Mariano test,2,4.3,0.47,True
+realized volatility,financial network,19,39.7,0.48,True
+graph neural network,cross-asset information,60,126.1,0.48,True
+machine learning,contagion / systemic risk,58,121.7,0.48,True
+machine learning,cross-asset information,20,40.4,0.49,True
+market stress / crisis,Diebold-Mariano test,2,4.1,0.49,True
+volatility forecasting,connectedness (Diebold-Yilmaz),36,72.1,0.5,True
+GARCH,machine learning,51,101.5,0.5,False
+financial network,Diebold-Mariano test,1,2.0,0.5,True
+regime switching,interpretability,7,13.6,0.51,False
+volatility forecasting,financial network,22,42.8,0.51,True
+deep learning,cross-asset information,62,118.0,0.53,True
+intraday / high-frequency,attention mechanism,35,65.5,0.53,True
+volatility spillover,financial network,47,88.3,0.53,True
+cryptocurrency,financial network,88,153.6,0.57,True
+volatility forecasting,deep learning,184,315.2,0.58,True
+connectedness (Diebold-Yilmaz),Diebold-Mariano test,2,3.4,0.59,True
+HAR model,machine learning,11,18.7,0.59,True
+financial network,regime switching,4,6.8,0.59,False
+contagion / systemic risk,Diebold-Mariano test,2,3.3,0.6,True
+intraday / high-frequency,deep learning,141,226.2,0.62,True
+cryptocurrency,machine learning,249,387.2,0.64,True
+volatility spillover,Diebold-Mariano test,4,6.1,0.65,True
+intraday / high-frequency,financial network,20,30.7,0.65,True
+contagion / systemic risk,interpretability,69,96.2,0.72,True
+deep learning,model confidence set,7,9.3,0.75,True
+intraday / high-frequency,machine learning,58,77.5,0.75,True
+volatility forecasting,interpretability,64,85.4,0.75,True
+connectedness (Diebold-Yilmaz),financial network,37,48.6,0.76,True
+market stress / crisis,model confidence set,2,2.6,0.78,True
+intraday / high-frequency,interpretability,48,61.2,0.78,True
+HAR model,contagion / systemic risk,10,12.4,0.81,True
+attention mechanism,cross-asset information,28,34.2,0.82,True
+volatility forecasting,contagion / systemic risk,60,71.6,0.84,True
+financial network,cross-asset information,14,16.0,0.87,True
+deep learning,Diebold-Mariano test,13,14.7,0.88,True
+financial network,market stress / crisis,54,58.6,0.92,True
+volatility forecasting,market stress / crisis,81,86.9,0.93,True
+cross-asset information,interpretability,30,32.0,0.94,True
+HAR model,market stress / crisis,15,15.1,1.0,True
+volatility forecasting,machine learning,112,108.0,1.04,True
+volatility spillover,model confidence set,4,3.9,1.04,True
+attention mechanism,financial network,67,61.6,1.09,True
+machine learning,attention mechanism,180,155.2,1.16,True
+machine learning,Diebold-Mariano test,6,5.1,1.19,True
+HAR model,connectedness (Diebold-Yilmaz),15,12.5,1.2,True
+realized volatility,contagion / systemic risk,81,66.4,1.22,True
+intraday / high-frequency,contagion / systemic risk,63,51.4,1.23,True
+cryptocurrency,realized volatility,261,211.2,1.24,True
+volatility forecasting,volatility spillover,162,131.0,1.24,True
+Diebold-Mariano test,interpretability,5,4.0,1.25,True
+cryptocurrency,intraday / high-frequency,211,163.4,1.29,True
+deep learning,financial network,287,212.5,1.35,True
+deep learning,attention mechanism,617,452.9,1.36,True
+financial network,interpretability,79,57.5,1.37,True
+graph neural network,financial network,314,227.1,1.38,True
+machine learning,financial network,102,72.8,1.4,True
+connectedness (Diebold-Yilmaz),model confidence set,3,2.1,1.41,True
+cryptocurrency,cross-asset information,122,85.3,1.43,True
+GARCH,connectedness (Diebold-Yilmaz),97,67.8,1.43,False
+machine learning,graph neural network,825,572.6,1.44,True
+intraday / high-frequency,market stress / crisis,93,62.3,1.49,True
+cryptocurrency,HAR model,59,39.5,1.49,True
+intraday / high-frequency,connectedness (Diebold-Yilmaz),77,51.8,1.49,True
+realized volatility,connectedness (Diebold-Yilmaz),102,66.9,1.52,True
+cryptocurrency,volatility forecasting,354,227.8,1.55,True
+graph neural network,interpretability,700,452.4,1.55,True
+machine learning,model confidence set,5,3.2,1.57,True
+machine learning,deep learning,841,535.9,1.57,True
+cryptocurrency,contagion / systemic risk,405,256.6,1.58,True
+realized volatility,market stress / crisis,127,80.6,1.58,True
+GARCH,contagion / systemic risk,106,67.2,1.58,False
+intraday / high-frequency,volatility spillover,149,94.0,1.59,True
+deep learning,interpretability,672,423.4,1.59,True
+deep learning,graph neural network,2654,1670.5,1.59,True
+realized volatility,GARCH,88,55.3,1.59,False
+contagion / systemic risk,financial network,78,48.3,1.62,True
+cryptocurrency,model confidence set,11,6.7,1.64,True
+graph neural network,attention mechanism,808,483.9,1.67,True
+attention mechanism,interpretability,206,122.6,1.68,True
+cryptocurrency,market stress / crisis,532,311.4,1.71,True
+HAR model,regime switching,3,1.8,1.71,False
+connectedness (Diebold-Yilmaz),regime switching,20,11.5,1.74,False
+intraday / high-frequency,GARCH,76,42.8,1.77,False
+cryptocurrency,volatility spillover,841,469.3,1.79,True
+cross-asset information,Diebold-Mariano test,2,1.1,1.8,True
+volatility spillover,contagion / systemic risk,270,147.5,1.83,True
+HAR model,volatility spillover,42,22.7,1.85,True
+realized volatility,volatility spillover,226,121.4,1.86,True
+intraday / high-frequency,cross-asset information,32,17.1,1.87,True
+GARCH,cross-asset information,42,22.3,1.88,False
+intraday / high-frequency,regime switching,14,7.3,1.93,False
+cryptocurrency,regime switching,70,36.3,1.93,False
+connectedness (Diebold-Yilmaz),cross-asset information,54,27.0,2.0,True
+cryptocurrency,connectedness (Diebold-Yilmaz),518,258.5,2.0,True
+cross-asset information,market stress / crisis,65,32.5,2.0,True
+realized volatility,regime switching,19,9.4,2.02,False
+volatility spillover,regime switching,43,20.9,2.06,False
+cryptocurrency,GARCH,441,213.9,2.06,False
+cryptocurrency,Diebold-Mariano test,22,10.7,2.06,True
+regime switching,Diebold-Mariano test,1,0.5,2.11,False
+GARCH,market stress / crisis,178,81.6,2.18,False
+connectedness (Diebold-Yilmaz),contagion / systemic risk,178,81.3,2.19,True
+machine learning,interpretability,338,145.1,2.33,True
+GARCH,volatility spillover,286,123.0,2.33,False
+HAR model,GARCH,26,10.3,2.51,False
+volatility forecasting,cross-asset information,60,23.8,2.52,True
+realized volatility,Diebold-Mariano test,7,2.8,2.54,True
+contagion / systemic risk,cross-asset information,68,26.8,2.54,True
+volatility spillover,cross-asset information,126,49.0,2.57,True
+realized volatility,cross-asset information,57,22.1,2.58,True
+volatility spillover,market stress / crisis,482,179.1,2.69,True
+volatility forecasting,intraday / high-frequency,123,45.6,2.7,True
+contagion / systemic risk,regime switching,31,11.4,2.72,False
+contagion / systemic risk,market stress / crisis,270,97.9,2.76,True
+intraday / high-frequency,Diebold-Mariano test,6,2.1,2.81,True
+market stress / crisis,regime switching,42,13.9,3.03,False
+realized volatility,volatility forecasting,184,58.9,3.12,True
+volatility spillover,connectedness (Diebold-Yilmaz),480,148.7,3.23,True
+connectedness (Diebold-Yilmaz),market stress / crisis,320,98.6,3.24,True
+HAR model,cross-asset information,15,4.1,3.64,True
+volatility forecasting,regime switching,37,10.1,3.65,False
+volatility forecasting,GARCH,229,59.7,3.84,False
+realized volatility,intraday / high-frequency,172,42.3,4.07,True
+GARCH,regime switching,40,9.5,4.2,False
+intraday / high-frequency,model confidence set,6,1.3,4.47,True
+cross-asset information,regime switching,17,3.8,4.48,False
+GARCH,Diebold-Mariano test,13,2.8,4.65,False
+GARCH,model confidence set,9,1.8,5.12,False
+realized volatility,model confidence set,9,1.7,5.18,True
+cross-asset information,model confidence set,4,0.7,5.71,True
+intraday / high-frequency,HAR model,46,7.9,5.82,True
+volatility forecasting,Diebold-Mariano test,18,3.0,6.05,True
+volatility forecasting,HAR model,74,11.0,6.72,True
+realized volatility,HAR model,77,10.2,7.54,True
+volatility forecasting,model confidence set,15,1.9,8.01,True
+HAR model,Diebold-Mariano test,5,0.5,9.7,True
+HAR model,model confidence set,7,0.3,21.57,True
+model confidence set,Diebold-Mariano test,4,0.1,45.66,True

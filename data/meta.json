@@ -1,0 +1,35 @@
+{
+ "symbols": [
+  "BTCUSDT",
+  "ETHUSDT",
+  "BNBUSDT",
+  "SOLUSDT",
+  "XRPUSDT",
+  "ADAUSDT",
+  "DOGEUSDT",
+  "LTCUSDT",
+  "LINKUSDT",
+  "DOTUSDT"
+ ],
+ "floors": {
+  "BTCUSDT": 0.06142401596983766,
+  "ETHUSDT": 0.0865652443084118,
+  "BNBUSDT": 0.07259194387855045,
+  "SOLUSDT": 0.17996461071978412,
+  "XRPUSDT": 0.08859802212570049,
+  "ADAUSDT": 0.08647975121374181,
+  "DOGEUSDT": 0.10151280403463261,
+  "LTCUSDT": 0.11381463314187132,
+  "LINKUSDT": 0.16773667931556097,
+  "DOTUSDT": 0.1726882252615289
+ },
+ "horizons": [
+  1,
+  4,
+  24
+ ],
+ "rows": 503760,
+ "first": "2021-01-01 01:00:00+00:00",
+ "last": "2026-10-01 00:00:00+00:00",
+ "rv": "sum of squared five-minute log returns in per cent within the hour"
+}

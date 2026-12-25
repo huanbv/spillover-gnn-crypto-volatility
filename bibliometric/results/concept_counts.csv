@@ -1,0 +1,21 @@
+concept,papers,share_pct,avg_year,in_study
+cryptocurrency,2068,39.5,2023.9,True
+realized volatility,535,10.2,2022.2,True
+volatility forecasting,577,11.0,2023.3,True
+intraday / high-frequency,414,7.9,2023.4,True
+HAR model,100,1.9,2022.9,True
+GARCH,542,10.3,2023.4,False
+machine learning,981,18.7,2024.9,True
+deep learning,2862,54.6,2024.8,True
+graph neural network,3058,58.4,2024.8,True
+attention mechanism,829,15.8,2024.9,True
+volatility spillover,1189,22.7,2023.1,True
+connectedness (Diebold-Yilmaz),655,12.5,2023.8,True
+contagion / systemic risk,650,12.4,2024.0,True
+financial network,389,7.4,2024.5,True
+cross-asset information,216,4.1,2024.5,True
+market stress / crisis,789,15.1,2023.6,True
+regime switching,92,1.8,2023.9,False
+model confidence set,17,0.3,2023.7,True
+Diebold-Mariano test,27,0.5,2025.1,True
+interpretability,775,14.8,2025.3,True

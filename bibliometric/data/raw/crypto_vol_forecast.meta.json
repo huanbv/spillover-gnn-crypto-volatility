@@ -1,0 +1,9 @@
+{
+  "name": "crypto_vol_forecast",
+  "query": "(cryptocurrency OR cryptocurrencies OR bitcoin OR ethereum OR crypto) AND (\"realized volatility\" OR \"realised volatility\" OR \"realized variance\" OR \"volatility forecasting\" OR \"volatility prediction\" OR \"forecasting volatility\")",
+  "years": "2012-2026",
+  "records": 612,
+  "openalex_count": 612,
+  "downloaded_utc": "2026-11-06T03:37:34+00:00",
+  "api": "https://api.openalex.org/works"
+}

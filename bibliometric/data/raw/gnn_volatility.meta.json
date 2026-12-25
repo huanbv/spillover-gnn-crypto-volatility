@@ -1,0 +1,9 @@
+{
+  "name": "gnn_volatility",
+  "query": "(\"graph neural network\" OR \"graph neural networks\" OR \"graph convolutional\" OR \"graph attention\" OR GNN OR \"spatio-temporal graph\" OR \"spatiotemporal graph\") AND (volatility OR \"realized variance\" OR \"stock market\" OR financial OR cryptocurrency)",
+  "years": "2012-2026",
+  "records": 3318,
+  "openalex_count": 3318,
+  "downloaded_utc": "2026-11-06T03:47:26+00:00",
+  "api": "https://api.openalex.org/works"
+}

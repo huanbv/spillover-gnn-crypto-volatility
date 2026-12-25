@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/hist_1m/
+data/*.parquet
+data/*.npz
+results/preds/
+results/times.npy
+results/gnn/*
+!results/gnn/log.jsonl
+bibliometric/data/raw/*.jsonl
+bibliometric/lit_search.jsonl
